@@ -1,30 +1,26 @@
 # Isabella Cappiello
-### Junior Data Scientist | Research Analyst
+Junior Data Scientist / Data Analyst · Causal Inference · R · Python · SQL
 
-[LinkedIn](https://linkedin.com/in/isabella-cappiello-data) | [Interactive Shiny Dashboard](https://isabella792.shinyapps.io/1euro-houses-impact-evaluation/) | **[📄 Download Full CV (PDF)](CV_Isabella_Cappiello_Junior_Data_Scientist.pdf)**
+[LinkedIn](https://www.linkedin.com/in/isabella-cappiello-data/) · 
+[Shiny dashboard](https://isabella792.shinyapps.io/1euro-houses-impact-evaluation/) · 
+[CV (PDF)](CV_Isabella_Cappiello_Junior_Data_Scientist.pdf)
 
-Double Degree MSc Candidate (IT/FR) specializing in Causal Inference, Spatio-Temporal ML, and programmatic pipelines for policy evaluation. Balancing graduate research with full-time STEM knowledge transfer.
+MSc in Analytics and Data Science (University of Brescia and Université de Strasbourg), 110/110 cum laude. I use R, Python and SQL for causal inference, policy evaluation and spatial data.
 
----
+## Selected work
+**Impact of Italy's €1-house scheme** (MSc thesis, 2026)   
+Staggered difference-in-differences (Callaway & Sant'Anna) on a panel of 7,896 municipalities (2005–2024), built from ISTAT and MEF open data, with an interactive R Shiny dashboard. Finding: no detectable effect on population. A paper based on the thesis, co-authored with Prof. N. Pontarollo, was presented at the XI IEI Workshop on International Economics, University of Alicante (Dec 2026).
 
-### 🔬 Core Expertise & Technical Stack
+**Student mental health classifier** (Python, 2025)   
+Random Forest with hyperparameter tuning, SMOTE and cost-sensitive learning to handle class imbalance.
 
-| Category | Skills & Frameworks |
-| :--- | :--- |
-| **Methodologies** | Causal Inference (Staggered DiD), Spatio-Temporal Statistics, Advanced Econometrics |
-| **Technical Stack** | R (`tidyverse`, `sf`, `leaflet`), Python (`scikit-learn`, `pandas`), SQL, Git, R Shiny |
-| **Languages** | English (C1 - Professional), Italian (Native), French (A2) |
+**Interrail route optimisation** (MILP)   
+The Orienteering Problem applied to a multi-city trip through Southern Europe.
 
----
+**Cultural participation in Italy during COVID-19** (R)    
+Analysis of ISTAT 2019–2020 microdata by region, age, gender and education.
 
-### 🚀 Featured Research & Production Pipelines
+## Stack
+R (tidyverse, sf, leaflet) · Python (pandas, scikit-learn) · SQL · R Shiny · Power BI · Git
 
-#### 📍 Spatio-Temporal Analysis: Impact of "1-Euro Houses"
-* **Context:** Master's Thesis Project | *R, Shiny, sf, leaflet*
-* Harmonized **20+ years of ISTAT/MEF institutional datasets** (7,900+ municipalities) via recursive spatial algorithms to handle administrative boundary changes.
-* Estimated socio-economic treatment effects utilizing **Staggered Difference-in-Differences (DiD)**.
-* 🌐 **Live App:** [Explore the Interactive Geospatial Dashboard](https://isabella792.shinyapps.io/1euro-houses-impact-evaluation/)
-
-#### 🏫 Institutional Knowledge Transfer & Operations
-* **Role:** STEM Educator (Data Analytics & Digital Literacy)
-* Designing and executing data integrity workflows and computational logic training for **200+ users** in public institutions.
+Italian (native) · English (professional) · Spanish and French (A2)
