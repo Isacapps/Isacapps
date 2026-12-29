@@ -15,13 +15,13 @@ Staggered difference-in-differences (Callaway & Sant'Anna) on a panel of 7,896 m
 Five models compared on survey data from 27,901 students. Best result: gradient boosting, ROC AUC 0.92 on a balanced test set.
 
 **[Stock price forecasting with synthetic data](https://github.com/Isacapps/Improving-forecast-of-a-time-series-model-with-synthetic-time-series-augmentation)** (Python, group project with Diego Fracassi and Francesca Vasta)  
-LSTM and XGBoost forecasts, testing whether synthetic series generated with TimeGAN improve them.
+LSTM and XGBoost forecasts of Microsoft prices. Synthetic data improved the LSTM models but not XGBoost; no model beat a simple baseline.
 
 **[NBA MVP predictor](https://github.com/Isacapps/the_mvp_predictor)** (Python, Power BI, group project with Carl-Dimitri Fogue and Célestin Lig)  
 Web scraping and cleaning of NBA statistics from 2010 to 2025, with a Power BI dashboard to compare players and teams. I wrote the scraper of players' personal data (Selenium, BeautifulSoup).
 
 **[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project)  
-Integer linear programming to choose the best trip among 20 cities within budget and travel-day limits.
+Integer linear programming to plan a trip among 20 cities within budget and travel-day limits.
 
 **[Cultural participation in Italy, 2019 vs 2020](https://github.com/Isacapps/cultural-participation-italy-2019-2020)** (R)  
 Descriptive analysis of ISTAT survey data: attendance fell from 59.3% to 56.4%, most among the youngest.
