@@ -21,7 +21,7 @@ LSTM and XGBoost forecasts, testing whether synthetic series generated with Time
 Web scraping and cleaning of NBA statistics from 2010 to 2025, with a Power BI dashboard to compare players and teams. I wrote the scraper of players' personal data (Selenium, BeautifulSoup).
 
 **[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project)  
-Integer linear programming to choose the best trip among 40 cities within budget and travel-day limits.
+Integer linear programming to choose the best trip among 20 cities within budget and travel-day limits.
 
 **[Cultural participation in Italy, 2019 vs 2020](https://github.com/Isacapps/cultural-participation-italy-2019-2020)** (R)  
 Descriptive analysis of ISTAT survey data: attendance fell from 59.3% to 56.4%, most among the youngest.
