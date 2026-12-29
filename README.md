@@ -11,6 +11,9 @@ MSc in Analytics and Data Science (University of Brescia and Université de Stra
 **Impact of Italy's €1-house scheme** (MSc thesis, 2026)   
 Staggered difference-in-differences (Callaway & Sant'Anna) on a panel of 7,896 municipalities (2005–2024), built from ISTAT and MEF open data, with an interactive R Shiny dashboard. Finding: no detectable effect on population. A paper based on the thesis, co-authored with Prof. N. Pontarollo, was presented at the XI IEI Workshop on International Economics, University of Alicante (Dec 2026).
 
+**[AI'm Hungry: canteen menu chatbot](https://github.com/Isacapps/crous-menu-rag-chatbot)** (Python, LangChain, Streamlit, group project with Adrien Busché and Diego Fracassi)  
+RAG chatbot that reads the online menus of university restaurants in Strasbourg, answers questions about them and warns about possible allergens.
+
 **[Student depression classification](https://github.com/Isacapps/student-depression-classification)** (Python, group project with Nathan Dubourg and Romain Sartori)  
 Five models compared on survey data from 27,901 students. Best result: gradient boosting, ROC AUC 0.92 on a balanced test set.
 
