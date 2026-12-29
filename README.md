@@ -2,16 +2,19 @@
 Junior Data Scientist / Data Analyst · Causal Inference · R · Python · SQL
 
 [LinkedIn](https://www.linkedin.com/in/isabella-cappiello-data/) · 
-[Shiny dashboard](https://isabella792.shinyapps.io/1euro-houses-impact-evaluation/) · 
+[Thesis dashboard](https://isabella792.shinyapps.io/1euro-houses-impact-evaluation/) · 
 [CV (PDF)](CV_Isabella_Cappiello_Junior_Data_Scientist.pdf)
 
 MSc in Analytics and Data Science (University of Brescia and Université de Strasbourg), 110/110 cum laude. I use R, Python and SQL for causal inference, policy evaluation and spatial data.
 
 ## Selected work
-**Impact of Italy's €1-house scheme** (MSc thesis, 2026)   
-Staggered difference-in-differences (Callaway & Sant'Anna) on a panel of 7,896 municipalities (2005–2024), built from ISTAT and MEF open data, with an interactive R Shiny dashboard. Finding: no detectable effect on population. A paper based on the thesis, co-authored with Prof. N. Pontarollo, was presented at the XI IEI Workshop on International Economics, University of Alicante (Dec 2026).
 
-### Université de Strasbourg projects (Aug 2024 – Mar 2025)
+### MSc thesis (2026)
+
+**[Impact of Italy's €1-house scheme](https://isabella792.shinyapps.io/1euro-houses-impact-evaluation/)** (R, R Shiny)  
+Staggered difference-in-differences (Callaway & Sant'Anna) on a panel of 7,896 municipalities (2005–2024), built from ISTAT and MEF open data. Finding: no detectable effect on population. The results are in an [interactive dashboard](https://isabella792.shinyapps.io/1euro-houses-impact-evaluation/), presented at the thesis defence. A paper based on the thesis, co-authored with Prof. N. Pontarollo, was presented at the XI IEI Workshop on International Economics, University of Alicante (Dec 2026).
+
+### Université de Strasbourg (Aug 2024 – Mar 2025)
 
 **[AI'm Hungry: canteen menu chatbot](https://github.com/Isacapps/crous-menu-rag-chatbot)** (Python, LangChain, Streamlit, group project with Adrien Busché and Diego Fracassi)  
 RAG chatbot that reads the online menus of university restaurants in Strasbourg, answers questions about them and warns about possible allergens.
@@ -27,7 +30,7 @@ Five models compared on survey data from 27,901 students. Best result: gradient 
 
 ### Other projects
 
-**[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (University of Brescia, 2024–2025, Python, Pyomo, group project with Luigina Bertolotti and Martina Pagan)  
+**[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project with Luigina Bertolotti and Martina Pagan, University of Brescia, 2024–2025)  
 Integer linear programming to plan a trip among 20 cities within budget and travel-day limits.
 
 **[Cultural participation in Italy, 2019 vs 2020](https://github.com/Isacapps/cultural-participation-italy-2019-2020)** (R)  
