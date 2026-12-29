@@ -11,14 +11,20 @@ MSc in Analytics and Data Science (University of Brescia and Université de Stra
 **Impact of Italy's €1-house scheme** (MSc thesis, 2026)   
 Staggered difference-in-differences (Callaway & Sant'Anna) on a panel of 7,896 municipalities (2005–2024), built from ISTAT and MEF open data, with an interactive R Shiny dashboard. Finding: no detectable effect on population. A paper based on the thesis, co-authored with Prof. N. Pontarollo, was presented at the XI IEI Workshop on International Economics, University of Alicante (Dec 2026).
 
-**Student mental health classifier** (Python, 2025)   
-Random Forest with hyperparameter tuning, SMOTE and cost-sensitive learning to handle class imbalance.
+**[Student depression classification](https://github.com/Isacapps/student-depression-classification)** (Python, group project)  
+Five models compared on survey data from 27,901 students. Best result: gradient boosting, ROC AUC 0.92 on a balanced test set.
 
-**Interrail route optimisation** (MILP)   
-The Orienteering Problem applied to a multi-city trip through Southern Europe.
+**[Stock price forecasting with synthetic data](https://github.com/Isacapps/Improving-forecast-of-a-time-series-model-with-synthetic-time-series-augmentation)** (Python, group project with Diego Fracassi and Francesca Vasta)  
+LSTM and XGBoost forecasts, testing whether synthetic series generated with TimeGAN improve them.
 
-**Cultural participation in Italy during COVID-19** (R)    
-Analysis of ISTAT 2019–2020 microdata by region, age, gender and education.
+**[NBA MVP predictor](https://github.com/Isacapps/the_mvp_predictor)** (Python, Power BI, group project with Carl-Dimitri Fogue and Célestin Lig)  
+Web scraping and cleaning of NBA statistics from 2010 to 2025, with a Power BI dashboard to compare players and teams.
+
+**[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project)  
+Integer linear programming to choose the best trip among 40 cities within budget and travel-day limits.
+
+**[Cultural participation in Italy, 2019 vs 2020](https://github.com/Isacapps/cultural-participation-italy-2019-2020)** (R)  
+Descriptive analysis of ISTAT survey data: attendance fell from 59.3% to 56.4%, most among the youngest.
 
 ## Stack
 R (tidyverse, sf, leaflet) · Python (pandas, scikit-learn) · SQL · R Shiny · Power BI · Git
