@@ -11,19 +11,23 @@ MSc in Analytics and Data Science (University of Brescia and Université de Stra
 **Impact of Italy's €1-house scheme** (MSc thesis, 2026)   
 Staggered difference-in-differences (Callaway & Sant'Anna) on a panel of 7,896 municipalities (2005–2024), built from ISTAT and MEF open data, with an interactive R Shiny dashboard. Finding: no detectable effect on population. A paper based on the thesis, co-authored with Prof. N. Pontarollo, was presented at the XI IEI Workshop on International Economics, University of Alicante (Dec 2026).
 
+### Université de Strasbourg projects (Aug 2024 – Mar 2025)
+
 **[AI'm Hungry: canteen menu chatbot](https://github.com/Isacapps/crous-menu-rag-chatbot)** (Python, LangChain, Streamlit, group project with Adrien Busché and Diego Fracassi)  
 RAG chatbot that reads the online menus of university restaurants in Strasbourg, answers questions about them and warns about possible allergens.
-
-**[Student depression classification](https://github.com/Isacapps/student-depression-classification)** (Python, group project with Nathan Dubourg and Romain Sartori)  
-Five models compared on survey data from 27,901 students. Best result: gradient boosting, ROC AUC 0.92 on a balanced test set.
-
-**[Stock price forecasting with synthetic data](https://github.com/Isacapps/Improving-forecast-of-a-time-series-model-with-synthetic-time-series-augmentation)** (Python, group project with Diego Fracassi and Francesca Vasta)  
-LSTM and XGBoost forecasts of Microsoft prices. Synthetic data improved the LSTM models but not XGBoost; no model beat a simple baseline.
 
 **[NBA MVP predictor](https://github.com/Isacapps/the_mvp_predictor)** (Python, Power BI, group project with Carl-Dimitri Fogue and Célestin Lig)  
 Web scraping and cleaning of NBA statistics from 2010 to 2025, with a Power BI dashboard to compare players and teams.
 
-**[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project with Luigina Bertolotti and Martina Pagan)  
+**[Stock price forecasting with synthetic data](https://github.com/Isacapps/Improving-forecast-of-a-time-series-model-with-synthetic-time-series-augmentation)** (Python, group project with Diego Fracassi and Francesca Vasta)  
+LSTM and XGBoost forecasts of Microsoft prices. Synthetic data improved the LSTM models but not XGBoost; no model beat a simple baseline.
+
+**[Student depression classification](https://github.com/Isacapps/student-depression-classification)** (Python, group project with Nathan Dubourg and Romain Sartori)  
+Five models compared on survey data from 27,901 students. Best result: gradient boosting, ROC AUC 0.92 on a balanced test set.
+
+### Other projects
+
+**[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (University of Brescia, 2024–2025, Python, Pyomo, group project with Luigina Bertolotti and Martina Pagan)  
 Integer linear programming to plan a trip among 20 cities within budget and travel-day limits.
 
 **[Cultural participation in Italy, 2019 vs 2020](https://github.com/Isacapps/cultural-participation-italy-2019-2020)** (R)  
