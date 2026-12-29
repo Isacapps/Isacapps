@@ -18,7 +18,7 @@ Five models compared on survey data from 27,901 students. Best result: gradient 
 LSTM and XGBoost forecasts, testing whether synthetic series generated with TimeGAN improve them.
 
 **[NBA MVP predictor](https://github.com/Isacapps/the_mvp_predictor)** (Python, Power BI, group project with Carl-Dimitri Fogue and Célestin Lig)  
-Web scraping and cleaning of NBA statistics from 2010 to 2025, with a Power BI dashboard to compare players and teams.
+Web scraping and cleaning of NBA statistics from 2010 to 2025, with a Power BI dashboard to compare players and teams. I wrote the scraper of players' personal data (Selenium, BeautifulSoup).
 
 **[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project)  
 Integer linear programming to choose the best trip among 40 cities within budget and travel-day limits.
