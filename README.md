@@ -28,6 +28,9 @@ LSTM and XGBoost forecasts of Microsoft prices. Synthetic data improved the LSTM
 **[Student depression classification](https://github.com/Isacapps/student-depression-classification)** (Python, group project with Nathan Dubourg and Romain Sartori)  
 Five models compared on survey data from 27,901 students. Best result: gradient boosting, ROC AUC 0.92 on a balanced test set.
 
+**[Traffic light control with Q-learning](https://github.com/Isacapps/traffic-light-q-learning)** (Python, group project with Ines Lemmiz)  
+A simulated traffic light learns when to switch. After correcting the reward and the traffic level, the average queue was 3.1 cars, against 3.6 for the best fixed-time light and 3.3 for a simple rule.
+
 ### Other projects
 
 **[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project with Luigina Bertolotti and Martina Pagan, University of Brescia, 2024–2025)  
