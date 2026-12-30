@@ -34,10 +34,24 @@ Customer segmentation and purchase prediction for a phone campaign. Contacting t
 **[Traffic light control with Q-learning](https://github.com/Isacapps/traffic-light-q-learning)** (Python, group project with Ines Lemmiz)  
 A simulated traffic light learns when to switch. After correcting the reward and the traffic level, the average queue was 3.1 cars, against 3.6 for the best fixed-time light and 3.3 for a simple rule.
 
-### Other projects
+### University of Brescia, MSc (2023 – 2025)
 
-**[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project with Luigina Bertolotti and Martina Pagan, University of Brescia, 2024–2025)  
+**[TripAdvisor ratings and hotel views](https://github.com/Isacapps/tripadvisor-rating-causal-inference)** (R, group project with Maria Doka, Samuela Paci and Martina Pagan)  
+Propensity score matching on 3,206 hotels in Rome. The evidence that better ratings bring more views is weak: significant in one model out of five.
+
+**[Loan approval classification](https://github.com/Isacapps/loan-approval-classification)** (R, group project with Martina Pagan)  
+Logistic regression, LDA, QDA and Naive Bayes on 328 applications. Meeting the credit guidelines matters most: this variable alone is as accurate as the best models.
+
+**[Interrail route optimisation](https://github.com/Isacapps/Interrail-Route-Optimization-MILP)** (Python, Pyomo, group project with Luigina Bertolotti and Martina Pagan)  
 Integer linear programming to plan a trip among 20 cities within budget and travel-day limits.
+
+**[Northwind queries](https://github.com/Isacapps/northwind-sql-cypher)** (SQL, Cypher)  
+The same 22 questions on a sales database, answered on relational tables and on a graph.
+
+### University of Brescia, BSc (2022 – 2023)
+
+**[Cryptocurrencies as a safe haven](https://github.com/Isacapps/crypto-safe-haven)** (R)  
+Time series models on daily prices from 2018 to 2022. Bitcoin and Ethereum did not protect against falls in the European stock market; Tether did only in the last phase.
 
 **[Cultural participation in Italy, 2019 vs 2020](https://github.com/Isacapps/cultural-participation-italy-2019-2020)** (R)  
 Descriptive analysis of ISTAT survey data: attendance fell from 59.3% to 56.4%, most among the youngest.
